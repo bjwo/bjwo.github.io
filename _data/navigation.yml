@@ -1,0 +1,18 @@
+# main links
+main:
+  - title: "EuroVelo 6"
+    url: /eurovelo6/
+  - title: "EuroVelo 7"
+    url: /eurovelo7/
+  - title: "EuroVelo 10"
+    url: /eurovelo10/
+
+left:
+#  - title: "Who am I?"
+#    url: /whoami/ 
+ - title: "EuroVelo 6 - along Danube to Black Sea"
+   url: /eurovelo6/
+ - title: "EuroVelo 7 - north to south Sweden"
+   url: /eurovelo7/
+ - title: "EuroVelo 10 - around the Baltic Sea"
+   url: /eurovelo10/

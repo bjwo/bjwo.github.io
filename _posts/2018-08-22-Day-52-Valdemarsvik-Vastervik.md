@@ -1,0 +1,24 @@
+---
+title: "EV10: Day 52: Valdemarsvik to Västervik"
+excerpt: "90 km"
+categories:
+  - EuroVelo10
+tags:
+  - Sweden
+---
+Life on the road continues… Not much to tell: the area is very hilly, which always makes for an exhausting ride, and the headwind doesn't help either. 😉 However, the sun is shining and morale is still good.
+<br><br>
+We cycled roughly 90 km from Valdemarsvik to Västervik. <br>
+The shelter we had picked out for the night was already taken by some German campervanners, but we found another one nearby.
+
+### Overnight stay
+
+We slept in a [nice shelter here](https://www.openstreetmap.org/node/6531758051).
+
+### Photos
+
+{% include photos day="52" no="9" %}
+
+### Route
+
+{% include route_map.html id="43497674" %}

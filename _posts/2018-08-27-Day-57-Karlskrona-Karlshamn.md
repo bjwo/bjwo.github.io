@@ -1,0 +1,21 @@
+---
+title: "EV10: Day 57: Karlskrona to Karlshamn"
+excerpt: "87 km"
+categories:
+  - EuroVelo10
+tags:
+  - Sweden
+---
+On the ride from Karlskrona to Karlshamn we spent our time closely monitoring the rain radar on our phones and dodging the frequent showers.
+
+### Overnight stay
+
+We slept in a [shelter](https://www.openstreetmap.org/node/5913836527).
+
+### Photos
+
+{% include photos day="57" no="7" %}
+
+### Route
+
+{% include route_map.html id="44471003" %}

@@ -1,0 +1,25 @@
+---
+title: "EV7: Day 20: Ängelholm to Helsingborg"
+excerpt: "66 km - 420 hm"
+categories:
+  - EuroVelo7
+tags:
+  - Sweden
+  - Shelter
+  - Kattegattleden
+---
+Today we set aside some time for sightseeing in Helsingborg, so we didn't push through to Malmö just yet.
+
+This even gave us some time to spend at a Helsingborg city beach, with a nice view of Denmark and the ferries shuttling between Helsingborg and Helsingør.
+
+This brought us to the end of the Kattegattleden. We really enjoyed it and can highly recommend it.
+
+In the evening we again had a quick shower at a guest harbor and then found a beautiful shelter directly on the beach. It was already occupied by a group of four German students, also on a bike trip, who kindly offered to share the shelter with us.
+
+## Photos
+
+{% include photos day="20" no="8" %}
+
+## Route
+
+{% include route_map.html id="89132662" %}

@@ -1,0 +1,23 @@
+---
+title: "EV10: Day 49: Stockholm to Trosa"
+excerpt: "93 km"
+categories:
+  - EuroVelo10
+tags:
+  - Sweden
+---
+Aaand we're back on the road again. After spending three days in Stockholm we were able to get Dani's bike fixed — this also gave us ample time to do some sightseeing in the beautiful city. 😍
+<br>
+So we made it out through the suburbs to the south and will now cycle along the coast. The shelter we had picked out beforehand was not accessible by bike, but we found shelter from the rain under the roof of a shooting range.
+
+### Overnight stay
+
+We slept in a shooting range stand [somewhere here](https://osm.org/go/0aV4KMCz9-?layers=C), as we couldn't find a way to the nearby shelter we were actually planning for.
+
+### Photos
+
+{% include photos day="49" no="9" %}
+
+### Route
+
+{% include route_map.html id="43262284" %}

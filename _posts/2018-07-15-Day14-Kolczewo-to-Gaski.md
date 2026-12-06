@@ -1,0 +1,29 @@
+---
+title: "EV10: Day 14: Kolczewo to Gąski"
+excerpt: "102 km"
+categories:
+  - EuroVelo10
+tags:
+  - Poland
+---
+For the first 40 km or so the roads were very rough and progress was slow. It's hard to see how this can be part of the official EuroVelo network.
+<br><br>
+Anyway, the landscape remains beautiful, and the beach towns all look the same, with the same shops, the same small carnival, and with lots and lots of people.
+<br><br>
+However, if you go through the national parks just a bit outside of town, you'll find beautiful long stretches of beach with hardly any people.
+<br><br>
+Also, I hardly met any other bikepackers, to my surprise.
+<br><br>
+After the city of Kołobrzeg there was this AMAZING cycle road (co-financed by the EU, as most cycle roads) right along the coast, and you could see the sea while riding. This was probably my favorite stretch of my journey so far.
+<br><br>
+I had to stop for the night even though I could have gone on, as there didn't seem to be any suitable camp sites ahead. So I ended up on a bigger camp site — nobody speaks English — not my most favorite place to sleep. Anyway, I got some good #pierogi and #pivo, did my laundry and watched the sunset on the beach. 🌅
+<br><br>
+#cycle2finland #bikepacking #102km #ev10 #eurovelo10
+
+I slept [here](https://www.openstreetmap.org/way/296669365).
+
+{% include photos day="14" no="11" %}
+
+### Route
+
+{% include route_map.html id="38890879" %}

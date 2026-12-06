@@ -1,0 +1,29 @@
+---
+title: "EV10: Day 59: Simrishamn to Trelleborg"
+excerpt: "116 km"
+categories:
+  - EuroVelo10
+tags:
+  - Sweden
+---
+Today we cycled the remaining 108 km from Simrishamn to Trelleborg along Sweden's south coast.
+<br><br>
+We woke up to a herd of cows chilling and eating next to our shelter.
+<br>
+Then the conditions were in our favour — hardly any headwind. Yay.
+<br>
+Once we arrived we met a lovely couple bikepacking on a tandem with a trailer and their 5-month-old son. They had also suffered on the same roads in northern Poland, so we had some stories to share. Really nice and inspiring people.
+<br>
+Tomorrow night we'll take the ferry to Rostock and then the train back home to Mannheim.
+
+### Overnight stay
+
+We slept in a hotel close to the port.
+
+### Photos
+
+{% include photos day="59" no="10" %}
+
+### Route
+
+{% include route_map.html id="44471056" %}

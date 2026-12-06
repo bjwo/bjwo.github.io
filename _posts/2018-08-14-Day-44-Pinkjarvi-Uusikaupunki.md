@@ -1,0 +1,23 @@
+---
+title: "EV10: Day 44: Pinkjärvi to Uusikaupunki"
+excerpt: "97 km"
+categories:
+  - EuroVelo10
+tags:
+  - Finland
+---
+Yesterday the weather got better again, and we cycled 97 km from Pinkjärvi to Uusikaupunki. The landscape was beautiful, and we really liked the towns of Eurajoki and Rauma.
+<br>
+Going to the sauna at golf clubs has now become a little tradition of ours. 😉
+
+### Overnight stay
+
+We slept in a somewhat hidden [shelter above the Uusikaupunki golf course](https://www.openstreetmap.org/node/5849838009). (Yes, you actually have to cross through the golf course to reach it.)
+
+### Photos
+
+{% include photos day="44" no="7" %}
+
+### Route
+
+{% include route_map.html id="42501208" %}

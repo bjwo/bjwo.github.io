@@ -1,0 +1,19 @@
+---
+title: "EV10: Day 12: Zehdenick to Anklam"
+excerpt: "116 km"
+categories:
+  - EuroVelo10
+tags:
+  - Germany
+---
+Almost made it to the Baltic Sea. Again I rode a bit on former railway tracks (Bahnradweg), which is the most wonderful thing for cyclists: straight, no steep inclines or curves, great road surface, beautiful surroundings. 😍🚂 I pitched my tent at the harbor in Anklam, and there are now many other cyclists around.
+<br><br>
+#cycle2finland #deutschlandperrad #116km #700hm #bikepacking
+
+I slept [here](https://www.openstreetmap.org/way/143689731).
+
+{% include photos day="12" no="7" %}
+
+### Route
+
+{% include route_map.html id="38549839" %}
